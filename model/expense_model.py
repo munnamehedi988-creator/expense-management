@@ -1,0 +1,11 @@
+from db import base
+from sqlalchemy import Column, Integer, Float, String
+
+
+
+class PersonalExpense(base):
+    __tablename__ = "expense"
+
+    id = Column(Integer, autoincrement= True, primary_key= True)
+    expense = Column(Integer)
+    description = Column(String(100))
