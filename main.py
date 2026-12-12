@@ -5,6 +5,6 @@ from routers.expense_router import router
 
 
 base.metadata.create_all(bind=engine)
-app = FastAPI(title="Expense manager")
+app = FastAPI(title="Mehedi Munna Expense manager")
 
 app.include_router(router)
